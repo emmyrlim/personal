@@ -42,6 +42,15 @@ export default async function Splash() {
         >
           <MailIcon className="h-6 w-6" />
         </LinkCard>
+        <div className="col-span-4 grid">
+          <LinkCard
+            title="MTG Graph Lab"
+            desc="Explore how Magic cards connect"
+            href="https://mtg.emmyrlim.com"
+          >
+            <GraphIcon className="h-6 w-6" />
+          </LinkCard>
+        </div>
       </div>
       <div>
         <Link
@@ -141,6 +150,31 @@ function MailIcon(props: SVGProps<SVGSVGElement>) {
     >
       <rect width="20" height="16" x="2" y="4" rx="2" />
       <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+    </svg>
+  );
+}
+
+function GraphIcon(props: SVGProps<SVGSVGElement>) {
+  return (
+    <svg
+      {...props}
+      xmlns="http://www.w3.org/2000/svg"
+      width="24"
+      height="24"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    >
+      <circle cx="12" cy="4.5" r="2.5" />
+      <path d="m10.2 6.3-3.9 3.9" />
+      <circle cx="4.5" cy="12" r="2.5" />
+      <path d="M7 12h10" />
+      <circle cx="19.5" cy="12" r="2.5" />
+      <path d="m13.8 17.7 3.9-3.9" />
+      <circle cx="12" cy="19.5" r="2.5" />
     </svg>
   );
 }
